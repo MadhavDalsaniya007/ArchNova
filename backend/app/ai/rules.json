@@ -1,0 +1,32 @@
+{
+  "ground_coverage_max": 0.65,
+  "far_max": 1.85,
+  "min_ceiling_height_ft": 9.5,
+  "max_stair_riser_in": 7.5,
+  "min_stair_tread_in": 10.0,
+  "min_door_width_ft": {
+    "main": 3.25,
+    "room": 2.75,
+    "bath": 2.25
+  },
+  "min_corridor_width_ft": 3.0,
+  "min_ventilation_ratio": 0.10,
+  "min_parking_ft": {
+    "w": 8.5,
+    "d": 15.0
+  },
+  "fire_egress_floors": 3,
+  "min_room_sizes": {
+    "living": {"min_area": 110, "min_dim": 10.0},
+    "dining": {"min_area": 72, "min_dim": 8.0},
+    "kitchen": {"min_area": 56, "min_dim": 7.0},
+    "master_bedroom": {"min_area": 100, "min_dim": 9.5},
+    "bedroom": {"min_area": 90, "min_dim": 9.0},
+    "bathroom": {"min_area": 24, "min_dim": 4.0},
+    "pooja": {"min_area": 16, "min_dim": 3.5},
+    "study": {"min_area": 56, "min_dim": 7.0},
+    "parking": {"min_area": 120, "min_dim": 8.5},
+    "balcony": {"min_area": 24, "min_dim": 4.0},
+    "utility": {"min_area": 20, "min_dim": 4.0}
+  }
+}
